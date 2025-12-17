@@ -108,7 +108,6 @@
         $max_value = -INF;
         $results = array();
         
-        // ВАРИАНТ 1: ЦИКЛ FOR (ВЫБРАННЫЙ)
         $x = $start_value;
         for ($i = 0; $i < $encounting; $i++, $x += $step) {
           if ($x <= 10) {
